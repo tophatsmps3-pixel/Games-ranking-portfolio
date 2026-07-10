@@ -1,0 +1,103 @@
+h1{
+text-align: center;
+margin-top: 40px;
+font-size: 70px;
+color: rgb(121, 89, 29)
+}
+
+body {
+  font-family: "Comic Sans MS", cursive;
+}
+
+.sidebar {
+    background-color: #8d6930;
+    width: 60px;
+    min-height: 100vh;
+    padding: 15px;
+    position: absolute; 
+    bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 5px 0px 8px #888888;
+    transition: width 0.5s ease;
+    
+   
+}
+.sidebar-big {
+    background-color: #8d6930;
+    width: 400px;
+    min-height: 100vh;
+    padding: 15px;
+    position: absolute; 
+    bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 5px 0px 8px #888888;
+    transition: width 0.5s ease;
+}
+.sidebar-button {
+   background-color: #8d6930;
+   width: 55px;
+   height: 55px;
+   margin-bottom: 15px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 10px;
+  
+   
+   
+}
+
+.sidebarshop-icon {
+   width: 55px;
+   height: 55px;
+   position: absolute;
+   
+
+   
+}
+.sidebarshop-icon:hover {
+    cursor: pointer;
+
+}
+
+.shop-frame {
+    background-color: #6c5124;
+    width: 1000px;
+    height: 500px;
+    box-align: center;
+    
+}
+
+.cookie {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 200px;
+    transition: transform 0.3s ease;
+    
+
+    
+}
+ .cookie:hover {
+     transform: scale(1.2);
+     cursor: pointer;
+
+ }
+ .cookie:active {
+    transform: scale(.8);
+}
+ .counter {
+    margin-top: 50px;
+    font-size: 75px;
+    text-align: center;
+ }
+.u {
+    background-color:#6c5124; 
+    height: 100px;
+    width: 300px;
+
+ }
